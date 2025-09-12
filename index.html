@@ -133,8 +133,8 @@ function calculate(){
         regimenNote = 'CrCl required to adjust dose for renal impairment.';
         maintenancePerDayMIU = 6.0; frequency='2-3 doses/day (adjust based on CrCl)';
       } else {
-        if(crcl<=50-30){ maintenancePerDayMIU = 5.5-7.5; frequency='3 doses/day (q8h)'; }
-        else if(crcl<=30-10){ maintenancePerDayMIU = 4.5-5.5; frequency='2 doses/day (q12h)'; }
+        if(crcl>=50){ maintenancePerDayMIU = 5.5-7.5; frequency='3 doses/day (q8h)'; }
+        else if(crcl>=30){ maintenancePerDayMIU = 4.5-5.5; frequency='2 doses/day (q12h)'; }
         else if(crcl=<10){ maintenancePerDayMIU = 3.5; frequency='1 dose/day (q24h)'; }
         else { maintenancePerDayMIU = 3.0; frequency='1 dose every 24–48h; consider specialist advice'; }
         if(hd==='yes'){
